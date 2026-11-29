@@ -99,6 +99,8 @@ Step-by-step labs from [handson](https://handson.metacog.co.kr/#/notes) — inst
 - [Draining a worker on the onprem two-node budget without losing Longhorn or Kafka redundancy](https://handson.metacog.co.kr/#/note/02-runbook~onprem-worker-drain-stateful-workloads)
 - [What a hypervisor under the lab would settle — and the four things it would not](https://handson.metacog.co.kr/#/note/04-reference~the-layer-under-the-three-node-lab)
 - [Proxmox on rented bare metal — 42 minutes, $0.29, and the snapshot that silently was not one](https://handson.metacog.co.kr/#/note/01-install~proxmox-on-ec2-bare-metal)
+- [On-prem Kubernetes with kubespray, and an Envoy Gateway route that proves itself](https://handson.metacog.co.kr/#/note/01-install~onprem-k8s-kubespray-envoy-gateway)
+- [Topic of the day — ingress-nginx is now actually retired, migrating one real route to Envoy Gateway](https://handson.metacog.co.kr/#/note/05-daily~2026-11-19-ingress-nginx-retirement-gateway-api-migration)
 
 ## Checklists
 

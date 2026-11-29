@@ -83,6 +83,7 @@ Step-by-step labs from [handson](https://handson.metacog.co.kr/#/notes) — inst
 - [OpenSearch — a single node, and the range query that quietly lies](https://handson.metacog.co.kr/#/note/01-install~opensearch-mappings-and-templates)
 - [Topic of the day — Prometheus 3.13 LTS, a self-scrape lab and the new min_of()/max_of()](https://handson.metacog.co.kr/#/note/05-daily~2026-08-11-prometheus-3-13-lts)
 - [SLOs and error budgets — burn-rate alerts that page once, and the SLI that records nothing](https://handson.metacog.co.kr/#/note/01-install~slo-error-budget-burn-rate)
+- [Topic of the day — Prometheus's `runtime.log_level` changes verbosity on a config reload, no restart, and a 200 from `/-/reload` doesn't prove it worked](https://handson.metacog.co.kr/#/note/05-daily~2026-11-21-prometheus-runtime-log-level-reload)
 
 ## Checklists
 
