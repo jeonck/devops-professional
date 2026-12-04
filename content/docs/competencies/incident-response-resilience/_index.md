@@ -78,6 +78,7 @@ Real incident write-ups from [ICT Problem Notes](https://fieldcases.metacog.co.k
 Step-by-step labs from [handson](https://handson.metacog.co.kr/#/notes) — install guides, runbooks and playbooks that were actually run, not just read:
 
 - [Diagnosing CrashLoopBackOff — from exit code to cause](https://handson.metacog.co.kr/#/note/03-troubleshoot~pod-crashloopbackoff)
+- [Topic of the day — Alertmanager 0.35.0 lets a weekday mute window wrap across the week, e.g. `friday:monday`](https://handson.metacog.co.kr/#/note/05-daily~2026-12-04-alertmanager-weekday-range-wraparound)
 
 ## Checklists
 
