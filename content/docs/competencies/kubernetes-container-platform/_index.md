@@ -97,6 +97,7 @@ Step-by-step labs from [handson](https://handson.metacog.co.kr/#/notes) — inst
 - [The first three minutes of a CKA attempt — shell setup and generated YAML](https://handson.metacog.co.kr/#/note/02-runbook~cka-exam-first-three-minutes)
 - [Migrate one route from ingress-nginx to Gateway API](https://handson.metacog.co.kr/#/note/02-runbook~ingress-nginx-to-gateway-api-migration)
 - [Topic of the day — kubectl debug's default --profile quietly became general in Kubernetes 1.36](https://handson.metacog.co.kr/#/note/05-daily~2026-12-02-kubectl-debug-default-profile)
+- [Topic of the day — Node Log Query goes stable in Kubernetes 1.36, and it crash-loops the kubelet if you get the two flags backwards](https://handson.metacog.co.kr/#/note/05-daily~2026-12-05-node-log-query-stable)
 - [CKA practice drills — five exam tasks, and the check that passes on each wrong answer](https://handson.metacog.co.kr/#/note/01-install~cka-practice-cluster-and-checks-that-lie)
 - [Draining a worker on the onprem two-node budget without losing Longhorn or Kafka redundancy](https://handson.metacog.co.kr/#/note/02-runbook~onprem-worker-drain-stateful-workloads)
 - [What a hypervisor under the lab would settle — and the four things it would not](https://handson.metacog.co.kr/#/note/04-reference~the-layer-under-the-three-node-lab)
