@@ -104,6 +104,7 @@ Step-by-step labs from [handson](https://handson.metacog.co.kr/#/notes) — inst
 - [Proxmox on rented bare metal — 42 minutes, $0.29, and the snapshot that silently was not one](https://handson.metacog.co.kr/#/note/01-install~proxmox-on-ec2-bare-metal)
 - [On-prem Kubernetes with kubespray, and an Envoy Gateway route that proves itself](https://handson.metacog.co.kr/#/note/01-install~onprem-k8s-kubespray-envoy-gateway)
 - [Topic of the day — ingress-nginx is now actually retired, migrating one real route to Envoy Gateway](https://handson.metacog.co.kr/#/note/05-daily~2026-11-19-ingress-nginx-retirement-gateway-api-migration)
+- [Topic of the day — metrics.k8s.io graduates to stable v1 in Kubernetes 1.37, but metrics-server still only serves v1beta1](https://handson.metacog.co.kr/#/note/05-daily~2026-12-06-metrics-api-v1-ga-metrics-server-gap)
 
 ## Checklists
 
