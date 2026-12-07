@@ -105,6 +105,7 @@ Step-by-step labs from [handson](https://handson.metacog.co.kr/#/notes) — inst
 - [On-prem Kubernetes with kubespray, and an Envoy Gateway route that proves itself](https://handson.metacog.co.kr/#/note/01-install~onprem-k8s-kubespray-envoy-gateway)
 - [Topic of the day — ingress-nginx is now actually retired, migrating one real route to Envoy Gateway](https://handson.metacog.co.kr/#/note/05-daily~2026-11-19-ingress-nginx-retirement-gateway-api-migration)
 - [Topic of the day — metrics.k8s.io graduates to stable v1 in Kubernetes 1.37, but metrics-server still only serves v1beta1](https://handson.metacog.co.kr/#/note/05-daily~2026-12-06-metrics-api-v1-ga-metrics-server-gap)
+- [Topic of the day — CoreDNS shipped the CVE-2026-26017 acl-bypass fix in 1.14.2's plugin.cfg, but the bypass survived until 1.14.3](https://handson.metacog.co.kr/#/note/05-daily~2026-12-07-coredns-acl-bypass-cve-2026-26017)
 
 ## Checklists
 
