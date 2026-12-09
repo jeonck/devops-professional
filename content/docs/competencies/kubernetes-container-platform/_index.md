@@ -89,6 +89,7 @@ Step-by-step labs from [handson](https://handson.metacog.co.kr/#/notes) — inst
 - [Schedulable-node budget — sizing add-ons before you install them](https://handson.metacog.co.kr/#/note/02-runbook~schedulable-node-budget)
 - [Draining and replacing a production node](https://handson.metacog.co.kr/#/note/02-runbook~k8s-node-drain-replace)
 - [Topic of the day — in-place Pod resize goes GA in Kubernetes 1.35](https://handson.metacog.co.kr/#/note/05-daily~2026-08-14-inplace-pod-resize-ga)
+- [Topic of the day — capping the CrashLoopBackOff delay per node (KEP-5593), and an out-of-range value takes the kubelet down with it](https://handson.metacog.co.kr/#/note/05-daily~2026-12-09-kubelet-crashloopbackoff-max-delay)
 - [Topic of the day — from Ingress to Gateway API, a 30-minute lab on kind](https://handson.metacog.co.kr/#/note/05-daily~2026-08-07-gateway-api)
 - [Valkey, Redis and Dragonfly on Kubernetes — one manifest, three answers](https://handson.metacog.co.kr/#/note/01-install~valkey-redis-dragonfly-on-kubernetes)
 - [Talos Linux — a Kubernetes node with no shell, and four things that stop it locally](https://handson.metacog.co.kr/#/note/01-install~talos-kubernetes-local-cluster)
