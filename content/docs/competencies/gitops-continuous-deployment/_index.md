@@ -79,6 +79,7 @@ Step-by-step labs from [handson](https://handson.metacog.co.kr/#/notes) — inst
 - [Topic of the day — mutual TLS for Argo CD's repo-server (new in 3.5)](https://handson.metacog.co.kr/#/note/05-daily~2026-08-15-argocd-repo-server-mtls)
 - [Topic of the day — Argo CD 3.6 makes Server-Side Diff the default for ServerSideApply=true Applications](https://handson.metacog.co.kr/#/note/05-daily~2026-11-20-argocd-3-6-server-side-diff-default)
 - [Topic of the day — Argo CD 3.6's rollback RBAC action is opt-in, and `sync` silently grants it until you turn the switch on](https://handson.metacog.co.kr/#/note/05-daily~2026-12-08-argocd-rollback-rbac)
+- [Topic of the day — Flux v2.10.2 verifies OCI layer digests after extraction, not just at download](https://handson.metacog.co.kr/#/note/05-daily~2026-12-13-flux-oci-layer-digest-verification)
 
 ## Checklists
 
