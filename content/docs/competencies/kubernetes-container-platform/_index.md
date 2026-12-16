@@ -109,6 +109,7 @@ Step-by-step labs from [handson](https://handson.metacog.co.kr/#/notes) — inst
 - [Topic of the day — CoreDNS shipped the CVE-2026-26017 acl-bypass fix in 1.14.2's plugin.cfg, but the bypass survived until 1.14.3](https://handson.metacog.co.kr/#/note/05-daily~2026-12-07-coredns-acl-bypass-cve-2026-26017)
 - [Topic of the day — kube-proxy's new "mode left unset" warning (KEP-5343) never reaches a Kubernetes Event, and nftables mode's scary startup error in kind isn't a failure](https://handson.metacog.co.kr/#/note/05-daily~2026-12-10-kube-proxy-nftables-default-warning)
 - [Topic of the day — KYAML, kubectl's flow-style YAML subset, goes stable in Kubernetes 1.37](https://handson.metacog.co.kr/#/note/05-daily~2026-12-11-kubectl-kyaml-ga)
+- [Topic of the day — HorizontalPodAutoscaler scale-to-zero goes Beta in Kubernetes 1.37](https://handson.metacog.co.kr/#/note/05-daily~2026-12-15-hpa-scale-to-zero-beta)
 
 ## Checklists
 
