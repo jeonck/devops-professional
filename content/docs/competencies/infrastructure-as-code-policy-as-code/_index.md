@@ -76,6 +76,7 @@ Step-by-step labs from [handson](https://handson.metacog.co.kr/#/notes) — inst
 - [Topic of the day — OpenTofu 1.13's `convert()` only looks like a plan-time type check](https://handson.metacog.co.kr/#/note/05-daily~2026-12-12-opentofu-convert-assume-functions)
 - [Crossplane — cloud resources as Kubernetes objects, and a status that says Ready about something deleted](https://handson.metacog.co.kr/#/note/01-install~crossplane-cloud-resources-as-crds)
 - [Pulumi on Kubernetes — a string that is an error message, and a preview that misses a deleted Deployment](https://handson.metacog.co.kr/#/note/01-install~pulumi-kubernetes-outputs-and-drift)
+- [Topic of the day — Terraform 1.17's `const` variables reach `required_providers`, but you must feed every command, not just `init`](https://handson.metacog.co.kr/#/note/05-daily~2026-12-18-terraform-117-const-provider-requirements)
 
 ## Checklists
 
