@@ -84,6 +84,7 @@ Step-by-step labs from [handson](https://handson.metacog.co.kr/#/notes) — inst
 - [Longhorn on an on-prem cluster — replicated block storage from node disks](https://handson.metacog.co.kr/#/note/01-install~longhorn-storage-onprem)
 - [Longhorn backup target — making snapshots into something that survives the cluster](https://handson.metacog.co.kr/#/note/01-install~longhorn-backup-target-onprem)
 - [cert-manager on-prem — certificates for hosts the internet cannot reach](https://handson.metacog.co.kr/#/note/01-install~cert-manager-onprem)
+- [Topic of the day — cert-manager 1.22 changes the default ECDSA curve from P-256 to P-384, and it only bites on reissue](https://handson.metacog.co.kr/#/note/05-daily~2026-12-19-cert-manager-1-22-ecdsa-default-curve)
 - [Pin a fixed IP to a LoadBalancer service in a MetalLB environment](https://handson.metacog.co.kr/#/note/02-runbook~metallb-pin-loadbalancer-ip)
 - [Assign a fixed IP to the ingress controller in a MetalLB environment](https://handson.metacog.co.kr/#/note/06-archive~assign-fixed-ip-ingress-controller-metallb)
 - [Schedulable-node budget — sizing add-ons before you install them](https://handson.metacog.co.kr/#/note/02-runbook~schedulable-node-budget)

@@ -84,6 +84,7 @@ How the [handson](https://handson.metacog.co.kr/#/notes) practice itself is run 
 - [Weekly review 2026-11-29](https://handson.metacog.co.kr/#/note/05-daily~2026-11-29-weekly)
 - [Weekly review 2026-12-06](https://handson.metacog.co.kr/#/note/05-daily~2026-12-06-weekly)
 - [Weekly review 2026-12-13](https://handson.metacog.co.kr/#/note/05-daily~2026-12-13-weekly)
+- [Weekly review 2026-12-20](https://handson.metacog.co.kr/#/note/05-daily~2026-12-20-weekly)
 
 ## Reference Library
 
