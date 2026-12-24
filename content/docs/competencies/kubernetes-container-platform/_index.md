@@ -113,6 +113,7 @@ Step-by-step labs from [handson](https://handson.metacog.co.kr/#/notes) — inst
 - [Topic of the day — HorizontalPodAutoscaler scale-to-zero goes Beta in Kubernetes 1.37](https://handson.metacog.co.kr/#/note/05-daily~2026-12-15-hpa-scale-to-zero-beta)
 - [Topic of the day — kubectl top and PSI can disagree about the same pod, and only one of them is telling you it's starving](https://handson.metacog.co.kr/#/note/05-daily~2026-12-16-psi-metrics-vs-cpu-utilization)
 - [Topic of the day — kubectl's kuberc preferences file goes stable in Kubernetes 1.38, and the old field names fail silently](https://handson.metacog.co.kr/#/note/05-daily~2026-12-23-kubectl-kuberc-stable)
+- [Topic of the day — Istio's prometheus.istio.io/scrape-targets merges a second app metrics port, and a dead target still returns 200](https://handson.metacog.co.kr/#/note/05-daily~2026-12-24-istio-prometheus-scrape-targets)
 
 ## Checklists
 
