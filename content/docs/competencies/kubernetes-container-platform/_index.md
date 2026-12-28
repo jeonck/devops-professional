@@ -114,6 +114,8 @@ Step-by-step labs from [handson](https://handson.metacog.co.kr/#/notes) — inst
 - [Topic of the day — kubectl top and PSI can disagree about the same pod, and only one of them is telling you it's starving](https://handson.metacog.co.kr/#/note/05-daily~2026-12-16-psi-metrics-vs-cpu-utilization)
 - [Topic of the day — kubectl's kuberc preferences file goes stable in Kubernetes 1.38, and the old field names fail silently](https://handson.metacog.co.kr/#/note/05-daily~2026-12-23-kubectl-kuberc-stable)
 - [Topic of the day — Istio's prometheus.istio.io/scrape-targets merges a second app metrics port, and a dead target still returns 200](https://handson.metacog.co.kr/#/note/05-daily~2026-12-24-istio-prometheus-scrape-targets)
+- [Topic of the day — kubectl's exec/port-forward WebSocket streaming (KEP-4006) reaches GA in Kubernetes 1.38, and the opt-out env vars are gone](https://handson.metacog.co.kr/#/note/05-daily~2026-12-28-kubectl-websocket-streaming-ga)
+- [Topic of the day — the built-in `edit` role quietly granted ACME Challenge creation, until cert-manager 1.20.3](https://handson.metacog.co.kr/#/note/05-daily~2026-12-27-cert-manager-edit-clusterrole-challenge-rbac)
 
 ## Checklists
 
