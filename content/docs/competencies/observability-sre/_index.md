@@ -87,6 +87,7 @@ Step-by-step labs from [handson](https://handson.metacog.co.kr/#/notes) — inst
 - [Topic of the day — Grafana Alloy 1.22's loki.enrich reaches public preview, and a stale duplicate inventory entry wins with no warning](https://handson.metacog.co.kr/#/note/05-daily~2026-12-14-alloy-loki-enrich-duplicate-target)
 - [Grafana Assistant — build a lab with known answers, then grade what the Assistant writes](https://handson.metacog.co.kr/#/note/01-install~grafana-assistant-lab)
 - [Topic of the day — Prometheus 3.17's automatic recording-rule metadata deduces the wrong type the moment you aggregate](https://handson.metacog.co.kr/#/note/05-daily~2026-12-25-prometheus-auto-recording-metadata)
+- [Topic of the day — Prometheus 3.17 reverts `__meta_kubernetes_service_loadbalancer_ip`, and on a MetalLB cluster it was never going to hold the address anyway](https://handson.metacog.co.kr/#/note/05-daily~2026-12-29-prometheus-317-loadbalancer-ip-label-revert)
 
 ## Checklists
 
