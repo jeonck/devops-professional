@@ -117,6 +117,7 @@ Step-by-step labs from [handson](https://handson.metacog.co.kr/#/notes) — inst
 - [Topic of the day — kubectl's exec/port-forward WebSocket streaming (KEP-4006) reaches GA in Kubernetes 1.38, and the opt-out env vars are gone](https://handson.metacog.co.kr/#/note/05-daily~2026-12-28-kubectl-websocket-streaming-ga)
 - [Topic of the day — the built-in `edit` role quietly granted ACME Challenge creation, until cert-manager 1.20.3](https://handson.metacog.co.kr/#/note/05-daily~2026-12-27-cert-manager-edit-clusterrole-challenge-rbac)
 - [Topic of the day — Helm 3 enters its last year of support; what actually happens when Helm 4 manages a release Helm 3 created](https://handson.metacog.co.kr/#/note/05-daily~2026-12-30-helm-3-eol-helm-4-migration)
+- [Topic of the day — Gateway API v1.7's TCPRoute is Standard/v1 now, but Envoy Gateway still ships an older, experimental-channel CRD bundle that serves v1alpha2 too](https://handson.metacog.co.kr/#/note/05-daily~2026-12-31-gateway-api-tcproute-v1-vs-envoy-gateway-bundle)
 
 ## Checklists
 
