@@ -79,6 +79,7 @@ Step-by-step labs from [handson](https://handson.metacog.co.kr/#/notes) — inst
 - [Vault — rotating a password without redeploying, and the two you rotated away that still work](https://handson.metacog.co.kr/#/note/01-install~vault-secrets-rotation)
 - [Harbor on Apple Silicon — three fixable failures, then one that is not](https://handson.metacog.co.kr/#/note/03-troubleshoot~harbor-installer-on-podman-arm64)
 - [Shrinking a container image 123× — and the two endpoints that stopped working](https://handson.metacog.co.kr/#/note/01-install~container-image-size-and-what-breaks)
+- [Topic of the day — Trivy's new crypto scanner catches a weak key in table output and misses it completely in CycloneDX](https://handson.metacog.co.kr/#/note/05-daily~2027-01-01-trivy-crypto-scanner-cyclonedx-blind-spot)
 
 ## Checklists
 
